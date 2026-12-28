@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nayera El-Mahdy, AI Engineer</title>
+<meta name="description" content="AI engineer in Cairo. LLM apps, RAG and computer vision, in Arabic and English.">
+<meta property="og:title" content="Nayera El-Mahdy, AI Engineer"><meta property="og:description" content="AI engineer in Cairo. LLM apps, RAG and computer vision, in Arabic and English."><meta property="og:type" content="website"><meta property="og:url" content="https://nayerayasser1.github.io/"><meta property="og:image" content="https://nayerayasser1.github.io/preview.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Lalezar&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffb3c9,#2a0a1b);--ink:light-dark(#2f0a1e,#ffe3eb);--hot:light-dark(#d3122f,#ff5a70);--ext:light-dark(#4a0f2e,#7d1c46);--deep:#4a0f2e;--k:#2f0a1e;--on:#ffe3eb;--pk:#ffd6e2;--rd:#d3122f;--line:light-dark(#2f0a1e40,#ffe3eb40);--sh:light-dark(#2f0a1e,#0d0207)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.n{font-family:"Dela Gothic One",Lalezar,Impact,system-ui,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,6.4vw,84px);line-height:1}h3{font-size:clamp(24px,2.9vw,38px)}
+p{margin:0;max-width:60ch}a{color:inherit;text-underline-offset:4px}svg{display:block;width:100%;height:auto}
+.band{padding:clamp(44px,6vw,92px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+button{font-family:inherit;color:inherit}
+.b{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:14px;font:700 17px Figtree,sans-serif;text-decoration:none;border:3px solid var(--k);background:#fff;color:var(--k);cursor:pointer;box-shadow:5px 5px 0 var(--sh);transition:transform .12s,box-shadow .12s}
+.b.f{background:var(--rd);color:#fff}.b:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--sh)}.b:active{transform:translate(5px,5px);box-shadow:0 0 0 var(--sh)}
+.row{display:flex;flex-wrap:wrap;gap:14px}:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding:14px max(5vw,16px)}nav a{padding:10px 0;text-decoration:none;font-weight:700}nav a:hover{text-decoration:underline wavy var(--hot) 2px}
+nav a.me{margin-right:auto;font:400 19px "Dela Gothic One",Impact,sans-serif}
+.hero{padding:0 0 clamp(48px,6vw,84px)}
+.name{position:relative;padding:calc(min(19.4vw,400px)*.44) 3vw 0}
+h1{display:flex;justify-content:center;font-size:min(19.4vw,400px);line-height:1;color:var(--rd);user-select:none}
+h1 span{display:block;text-shadow:.012em .012em 0 var(--ext),.024em .024em 0 var(--ext),.036em .036em 0 var(--ext),.048em .048em 0 var(--ext),.06em .06em 0 var(--ext);transition:transform .28s cubic-bezier(.3,1.9,.5,1);cursor:pointer}
+h1 span:nth-child(odd){transform:rotate(-3deg)}h1 span:nth-child(even){transform:translateY(.05em) rotate(3deg)}
+h1 span:nth-child(3){margin-left:-.17em}h1 span:nth-child(4){margin-left:-.05em}h1 span:nth-child(6){margin-left:-.05em}
+h1 span:hover,h1 span.j{transform:translateY(-.13em) rotate(-9deg) scale(1.06)}
+.st{position:absolute;z-index:3;touch-action:none;cursor:grab;user-select:none;font:400 clamp(15px,1.9vw,25px)/1.05 "Dela Gothic One",Lalezar,Impact,sans-serif;padding:.5em .8em;border:3px solid var(--k);color:var(--k);filter:none;box-shadow:4px 4px 0 var(--sh)}
+.st:active{cursor:grabbing}.st i{display:block;font-style:normal}
+.s1{left:4%;bottom:-14px;background:#fff;border-radius:99px;rotate:-9deg}
+.s2{right:5%;top:22%;background:var(--pk);border-radius:12px;rotate:8deg}
+.s3{left:43%;bottom:-26px;background:var(--deep);color:#fff;border-color:#fff;border-radius:12px;rotate:4deg}
+.s4{right:7%;bottom:-8px;width:clamp(74px,10vw,136px);padding:0;border:0;box-shadow:none;rotate:12deg}
+#peek{transform-origin:50% 100%;transition:rotate .3s;position:absolute;z-index:0;left:57%;top:0;width:calc(var(--f)*1.06);margin-left:calc(var(--f)*-.5);padding:0;border:0;background:none;cursor:pointer;height:calc(var(--f)*.74);overflow:hidden;border-radius:0}
+#peek img{transform-origin:50% 100%;animation:pop .8s 1s cubic-bezier(.3,1.6,.5,1) backwards,bob 4.5s 2s ease-in-out infinite;transition:translate .25s}#peek.d svg{translate:0 75%}
+.name{--f:min(19.4vw,400px)}h1{position:relative;z-index:1;pointer-events:none}h1 span{pointer-events:auto;animation:drop .7s calc(var(--n)*.08s) cubic-bezier(.3,1.5,.5,1) backwards}
+.hands{position:absolute;z-index:2;left:57%;width:calc(var(--f)*.8);margin-left:calc(var(--f)*-.4);top:calc(var(--f)*.57);animation:hd .3s 1.3s backwards;pointer-events:none}
+@keyframes pop{from{transform:translateY(80%)}}@keyframes bob{50%{transform:translateY(3%) rotate(1.5deg)}}@keyframes drop{from{transform:translateY(-140%) rotate(24deg)}}@keyframes hd{from{opacity:0}}
+.ey{transform-box:fill-box;transform-origin:center;animation:bl 4.2s infinite}@keyframes bl{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+.st{animation:wg 3.6s ease-in-out infinite}.s2{animation-delay:-1.1s}.s3{animation-delay:-2s}@keyframes wg{50%{transform:rotate(4deg) translateY(-5px)}}.s4 svg{animation:sp 2.8s ease-in-out infinite}.st:active{animation:none;scale:1.1}@keyframes sp{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg) scale(1.08)}}.girl{overflow:visible}img.girl{display:block;width:100%;height:auto}div.girl{position:relative;aspect-ratio:904/1172;width:100%}div.girl img{position:absolute;inset:0;width:100%;height:100%}#peek img{margin-top:-6%}.gr{display:flex;flex-direction:column;gap:30px}.gr .girl{margin-top:auto;margin-bottom:calc(-1*clamp(44px,6vw,92px));max-width:400px;margin-inline:auto}.tas{transform-box:fill-box;transform-origin:50% 0;animation:wave 2.2s ease-in-out infinite}
+#wave i{animation:wv 1.5s calc(var(--n)*-.13s) ease-in-out infinite}@keyframes wv{50%{transform:scaleY(.62)}}
+.wv{transform-origin:20.8% 58.9%;animation:wave 1.3s ease-in-out infinite}@keyframes wave{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(11deg)}}
+.ct{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:center}.ct .girl{margin:0 auto calc(-1*clamp(44px,6vw,92px));max-width:440px}
+.art g[stroke-width="9"] path{transform-box:fill-box;transform-origin:center;animation:wv 1.1s ease-in-out infinite}.art g[stroke-width="9"] path+path{animation-delay:-.6s}
+.art .pin{transform-box:fill-box;transform-origin:50% 100%;animation:pin 1.4s ease-in-out infinite}@keyframes pin{50%{transform:translateY(-12px) scale(1.05,.97)}}
+.car{offset-path:path("M-20 354C160 354 150 244 290 244");offset-distance:62%;animation:dr 5s ease-in-out infinite}@keyframes dr{0%{offset-distance:0%}70%,100%{offset-distance:88%}}
+.fan path{animation:fan 3.4s ease-in-out infinite}.fan path:nth-child(2){animation-delay:.12s}@keyframes fan{50%{transform:translate(12px,-12px)}}
+.rv{transform-box:fill-box;transform-origin:center;animation:rv 1.5s ease-in-out infinite}@keyframes rv{50%{transform:scale(1.12)}}.ball{animation:ball 2.6s ease-in-out infinite}@keyframes ball{50%{transform:translate(34px,-18px)}}
+.ph{transform-box:fill-box;transform-origin:center;animation:ring 2.4s infinite}@keyframes ring{0%,60%,100%{rotate:0deg}66%,78%,90%{rotate:4deg}72%,84%{rotate:-4deg}}
+@supports (animation-timeline:view()){.t{animation:in linear both;animation-timeline:view();animation-range:entry 0% entry 90%}@keyframes in{from{transform:translateY(90px) rotate(var(--e,6deg)) scale(.92)}}.t:nth-child(even){--e:-6deg}.in>h2{animation:sl linear both;animation-timeline:view();animation-range:entry 0% cover 34%}@keyframes sl{from{transform:translateX(16vw)}}}
+.hb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(28px,5vw,72px);align-items:start;padding:clamp(44px,4.4vw,64px) max(5vw,16px) 0;max-width:calc(1240px + 10vw);margin:auto}
+.hb h2{font-size:clamp(29px,3.6vw,50px);line-height:1.1}.hb p.l{font-size:19px;margin:20px 0 28px}
+.demo{background:var(--deep);color:var(--on);border:3px solid var(--k);border-radius:24px;padding:clamp(18px,2.4vw,30px);box-shadow:12px 12px 0 var(--rd)}
+.demo header{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.demo header span{font:400 21px "Dela Gothic One",Impact,sans-serif}.demo small{font-size:14px;opacity:.88}.nt{margin-top:12px}
+#wave{display:flex;align-items:center;gap:3px;height:112px;margin:16px 0 4px;position:relative}
+#wave i{flex:1;border-radius:4px;background:#ffe3eb55;transition:background .25s}#wave i.on{background:#ff6a7c}
+#head{position:absolute;top:0;bottom:0;width:2px;background:#fff;transition:left .5s cubic-bezier(.3,.8,.3,1)}
+#head span{position:absolute;top:-6px;left:50%;transform:translateX(-50%);background:#fff;color:var(--k);font:700 13px/1 Figtree,sans-serif;padding:5px 8px;border-radius:99px;font-variant-numeric:tabular-nums}
+.qs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.qs button{min-height:44px;padding:8px 14px;border-radius:12px;border:2px solid #ffe3eb77;background:none;color:var(--on);font:600 15px/1.25 Figtree,sans-serif;cursor:pointer;text-align:start}
+.qs button[aria-pressed=true]{background:var(--pk);color:var(--k);border-color:var(--pk)}
+#ans{background:#ffe3eb17;border-radius:14px;padding:16px;min-height:132px}#ans q{display:block;opacity:.88;font-size:15px;margin-top:8px;quotes:none}#ans strong{color:#ff9aa7}
+
+.tick{background:var(--rd);color:#fff;border-block:4px solid var(--k);overflow:hidden;rotate:-1.6deg;width:104%;margin:0 -2% -22px;position:relative;z-index:2}
+.tick div{display:flex;width:max-content;animation:t 34s linear infinite;font:400 clamp(20px,2.6vw,34px)/1 "Dela Gothic One",Impact,sans-serif;padding:16px 0}.tick:hover div{animation-play-state:paused}
+.tick span{padding:0 20px;white-space:nowrap}.tick span:nth-child(even){color:#ffc2d2}@keyframes t{to{transform:translateX(-50%)}}
+
+#work{background:var(--deep);color:var(--on);padding-top:clamp(84px,9vw,130px)}#work h2{margin-bottom:clamp(26px,3vw,44px);color:var(--pk)}
+.p{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border:4px solid var(--k);border-radius:28px;overflow:hidden;margin-bottom:28px;color:var(--k);background:var(--c)}
+.p .art{background:var(--a);display:flex;align-items:center;border-right:4px solid var(--k)}.p .art svg{height:100%}
+.p>div+div{padding:clamp(22px,3.4vw,50px);align-self:center}.p small{display:inline-block;font-size:15px;font-weight:700;background:var(--k);color:#fff;border-radius:8px;padding:4px 10px;rotate:-1.5deg}
+.p h3{margin:14px 0}.p p+p{margin-top:12px}.tools{font-size:15px;font-weight:600}
+.r{display:flex;flex-wrap:wrap;column-gap:16px;align-items:end;margin:18px 0 12px}.r b.n{font-size:clamp(44px,5.6vw,76px);font-weight:400}.r span{padding-bottom:6px;max-width:26ch;line-height:1.35}
+.bars{margin:18px 0 14px;display:grid;gap:8px}.bars div{height:46px;border-radius:10px;border:3px solid var(--k);background:#fff;display:flex;align-items:center;padding:0 14px;font-weight:700;white-space:nowrap}.bars div+div{background:var(--rd);color:#fff;width:21.4%;min-width:118px}
+@media(min-width:1000px) and (min-height:720px){.p{position:sticky;top:calc(18px + var(--i)*16px);min-height:480px}}
+.team{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}.team>div{padding:clamp(22px,3.4vw,50px)}.team>div+div{padding-top:clamp(22px,3.4vw,50px)}
+
+#toys p.sub{font-size:19px;margin:26px 0 34px}
+.g{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px}
+.t{grid-column:span 2;border:4px solid var(--k);border-radius:24px;background:var(--c);color:var(--k);padding:22px;box-shadow:7px 7px 0 var(--sh);display:flex;flex-direction:column;gap:12px;rotate:var(--w,0deg);transition:rotate .2s,translate .2s}
+.t.w{grid-column:span 4}.t:hover,.t:focus-within{rotate:0deg;translate:0 -4px}
+.t h3{font-size:25px}.t p{font-size:16px}.t>a{margin-top:auto;font-weight:700;padding:8px 0;align-self:start}
+.t .box{background:#fff;border:3px solid var(--k);border-radius:16px;padding:14px;flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px;overflow:hidden}
+.t.dk{color:#fff}.t.dk .box{color:var(--k)}
+.ch{display:flex;flex-wrap:wrap;gap:8px}.ch button{min-height:44px;padding:6px 13px;border-radius:12px;border:2.5px solid var(--k);background:#fff;color:var(--k);font-weight:700;font-size:15px;cursor:pointer;text-align:start;line-height:1.2}.ch button[aria-pressed=true]{background:var(--k);color:#fff}
+.t p.big{font:400 34px/1 "Dela Gothic One",Impact,sans-serif}.out{min-height:3em;font-weight:600}
+#hand .hit{cursor:pointer;pointer-events:all;outline:none}#hand .hit:focus-visible path{stroke:#d3122f66}
+select{font:600 16px Figtree,sans-serif;min-height:46px;width:100%;border:2.5px solid var(--k);border-radius:12px;background:#fff;color:var(--k);padding:0 10px}
+.two{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}.mv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.mv div{border-radius:12px;padding:12px;background:var(--rd);color:#fff;min-height:104px;display:flex;flex-direction:column;justify-content:space-between;font-weight:700;line-height:1.2}.mv div:nth-child(2){background:var(--deep)}.mv div:nth-child(3){background:#c74a6e}.mv small{font-size:14px}
+.pas{border-radius:10px;padding:9px 12px;font-size:15px;line-height:1.4;background:#f5eef1;transition:background .2s}.pas.hit{background:#ffe14d;font-weight:600}
+.met{height:22px;border:3px solid var(--k);border-radius:99px;background:linear-gradient(90deg,#d3122f,#ffd6e2 50%,#3f8a41);position:relative}.met i{position:absolute;top:-10px;width:12px;height:36px;margin-left:-6px;border-radius:6px;background:var(--k);transition:left .45s cubic-bezier(.3,1.7,.5,1)}
+@media(max-width:1000px){.t,.t.w{grid-column:span 3}.t.w,.t.e{grid-column:1/-1}}
+@media(max-width:640px){.t,.t.w{grid-column:1/-1;rotate:0deg}.mv{grid-template-columns:minmax(0,1fr)}.mv div{min-height:0;gap:6px}.two{grid-template-columns:minmax(0,1fr);text-align:center}}
+@media(max-width:860px){.ct{grid-template-columns:minmax(0,1fr)}.ct .girl{max-width:330px;margin-top:20px}.hb,.p,.team{grid-template-columns:minmax(0,1fr)}.p .art{border-right:0;border-bottom:4px solid var(--k)}.team>div+div{padding-top:0}.demo{box-shadow:7px 7px 0 var(--rd)}}
+@media(max-width:480px){nav a.me{width:100%}.name{padding-bottom:30px}.st{padding:.45em .65em;border-width:2.5px;font-size:14px}.s1{bottom:-2px}.s2{top:6px;right:3%}.s3{bottom:-8px}.s4{bottom:-14px;width:64px;padding:0}nav{gap:0 20px}}
+
+#skills{background:var(--rd);color:#fff}#skills dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:30px 48px;margin:38px 0 0}
+dt{font:400 21px/1.2 "Dela Gothic One",Impact,sans-serif;margin-bottom:8px}dd{margin:0;font-weight:500}
+#about .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,72px)}
+#about{overflow:clip}#about ul{list-style:none;margin:0;padding:0}#about li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 20px;padding:18px 0;border-top:3px solid var(--line)}#about li:first-child{border:0;padding-top:4px}
+#contact{background:var(--deep);color:var(--on)}#contact h2{font-size:clamp(46px,11vw,150px);color:var(--pk)}#contact a.mail{display:inline-block;font:700 clamp(22px,4vw,44px)/1.15 Figtree,sans-serif;margin:22px 0 30px;overflow-wrap:anywhere}
+@media(max-width:760px){.gr .girl{margin:0 auto;max-width:290px;border-bottom:4px solid var(--ink)}#about .in,#about li{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<nav><a class="me" href="#contact">Nayera El-Mahdy</a><a href="#work">Work</a><a href="#toys">Playground</a><a href="#skills">Skills</a><a href="#about">About</a></nav>
+<section class="hero"><div class="name"><button type="button" id="peek" aria-label="Say hello to cartoon Nayera"><img class="girl pk" src="nayera.webp" width="904" height="1172" alt="Cartoon of Nayera in a beige hijab and a white T-shirt, arms crossed"></button><h1 aria-label="Nayera"><span style="--n:0">N</span><span style="--n:1">A</span><span style="--n:2">Y</span><span style="--n:3">E</span><span style="--n:4">R</span><span style="--n:5">A</span></h1>
+<div class="st s1">AI Engineer</div><div class="st s2">Made in Cairo</div><div class="st s3">Python, mostly</div>
+<div class="st s4"><svg viewBox="0 0 120 120" role="img" aria-label="RAG sticker"><path id="burst" fill="#ffe14d" stroke="#2f0a1e" stroke-width="4" stroke-linejoin="round"/><text x="60" y="71" text-anchor="middle" font-size="29" fill="#2f0a1e">RAG</text></svg></div></div>
+<div class="hb"><div><h2>My AI reads, listens and watches football</h2><p class="l">LLM apps, RAG and computer vision, in Arabic and English. Go on, drag the stickers. Then ask the meeting something.</p>
+<div class="row"><a class="b f" href="#work">See the work</a><a class="b" href="#toys">Play with the small ones</a></div></div>
+<div class="demo"><header><span>Ask the meeting</span><small>42 minutes</small></header>
+<div id="wave" aria-hidden="true"><div id="head"><span></span></div></div>
+<div class="qs" role="group" aria-label="Questions"></div><div id="ans" aria-live="polite"></div>
+<p class="nt"><small>Sample meeting written for this page. It shows how ORRIS MeetingNotes answers.</small></p></div></div></section>
+<div class="tick" aria-hidden="true"><div id="tk"></div></div>
+<section class="band" id="work"><div class="in"><h2>The big ones</h2>
+<article class="p" style="--i:0;--c:#ffd6e2;--a:#ffb3c7"><div class="art"><svg preserveAspectRatio="xMaxYMid slice" viewBox="0 0 560 400" role="img" aria-label="Slides fanning out of an event brief"><rect width="560" height="400" fill="#ffb3c7"/><path d="M0 310h560v90H0z" fill="#f58ba8"/>
+<g transform="translate(70 96)"><path d="M12 12h150v214H12z" fill="#c74a6e"/><path d="M0 0h150v214H0z" fill="#fff"/><path d="M20 26h74v12H20zM20 56h110v7H20zM20 74h110v7H20zM20 92h84v7H20zM20 128h110v7H20zM20 146h96v7H20z" fill="#4a0f2e"/><circle cx="112" cy="184" r="15" fill="#d3122f"/></g>
+<path d="M240 200h38m-13-13 13 13-13 13" fill="none" stroke="#4a0f2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(300 78)"><g class="fan"><path d="M46 8h194v120H46z" fill="#4a0f2e"/><path d="M28 48h194v120H28z" fill="#d3122f"/><path d="M12 92h194v124H12z" fill="#c74a6e"/></g><path d="M0 100h194v124H0z" fill="#fff"/><path d="M0 100h78v124H0z" fill="#4a0f2e"/><path d="m0 224 44-56 34 40v16z" fill="#ff8fa9"/><circle cx="54" cy="130" r="11" fill="#ffd6e2"/><path d="M94 124h78v12H94zM94 152h84v6H94zM94 168h84v6H94zM94 184h56v6H94z" fill="#4a0f2e"/></g></svg></div><div><small>Orris Event Solutions, used by the team</small><h3>ORRIS AI Proposal Studio</h3>
+<p>Writing a full event proposal used to take weeks. This tool reads the brief, suggests creative directions and builds an editable deck in Arabic or English.</p>
+<div class="r"><b class="n">4.7 min</b><span>median time to a complete first draft, up to about 100 slides</span></div><p class="tools">LLM applications, PowerPoint export, Arabic right-to-left text</p></div></article>
+<article class="p" style="--i:1;--c:#ff8fa9;--a:#4a0f2e"><div class="art"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 560 400" role="img" aria-label="Two speakers' voices becoming notes with a marked minute"><rect width="560" height="400" fill="#4a0f2e"/><path d="M0 0h560v150L0 250z" fill="#5f173c"/>
+<g fill="#ffb3c7"><circle cx="92" cy="120" r="34"/><path d="M36 214a56 50 0 0 1 112 0z"/></g><g fill="#ff6a7c"><circle cx="92" cy="268" r="34"/><path d="M36 362a56 50 0 0 1 112 0z"/></g>
+<g stroke-width="9" stroke-linecap="round"><path d="M180 128v24M200 108v64M220 122v36M240 98v84M260 116v48" stroke="#ffb3c7"/><path d="M180 280v24M200 262v60M220 246v92M240 270v44M260 284v16" stroke="#ff6a7c"/></g>
+<g transform="translate(312 70)"><path d="M12 12h190v262H12z" fill="#1b0511"/><path d="M0 0h190v262H0z" fill="#fff"/><path d="M22 28h88v12H22zM22 60h146v7H22zM22 78h146v7H22zM22 96h104v7H22z" fill="#4a0f2e"/><path d="M14 122h162v52H14z" fill="#ffd6e2"/><path d="M24 136h54v24H24z" fill="#d3122f"/><text x="51" y="153" font-family="Figtree,sans-serif" font-weight="700" font-size="14" fill="#fff" text-anchor="middle">18:40</text><path d="M90 138h74v6H90zM90 152h52v6H90zM22 196h146v7H22zM22 214h120v7H22z" fill="#4a0f2e"/></g></svg></div><div><small>Orris Event Solutions, used by the team</small><h3>ORRIS MeetingNotes</h3>
+<p>It transcribes Arabic and English meetings, separates the speakers and pulls out summaries, decisions and action items.</p>
+<p>A RAG assistant answers questions across all the meetings. Every answer links to the exact minute, so people can check it instead of trusting it.</p><p class="tools" style="margin-top:18px">RAG, speech to text, speaker separation</p></div></article>
+<article class="p" style="--i:2;--c:#ffffff;--a:#2f8a4e"><div class="art"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 560 400" role="img" aria-label="A football pitch with a foul marked for review"><rect width="560" height="400" fill="#2f8a4e"/><path d="M0 0h80v400H0zM160 0h80v400h-80zM320 0h80v400h-80zM480 0h80v400h-80z" fill="#389a5a"/>
+<g fill="none" stroke="#fff" stroke-width="5"><path d="M28 28h504v344H28z"/><path d="M532 104H400v192h132M532 154h-52v92h52"/><path d="M400 164a44 44 0 0 0 0 72"/><path d="M190 28v344"/><circle cx="190" cy="200" r="56"/></g>
+<ellipse cx="352" cy="222" rx="22" ry="7" fill="#1d5c33"/><circle cx="346" cy="202" r="18" fill="#d3122f"/><ellipse cx="392" cy="214" rx="22" ry="7" fill="#1d5c33"/><circle cx="386" cy="194" r="18" fill="#ffd6e2"/><circle class="ball" cx="424" cy="230" r="8" fill="#fff"/>
+<path class="rv" d="M312 164v-18h20M400 146h20v18M420 232v18h-20M332 250h-20v-18" fill="none" stroke="#ffe14d" stroke-width="6"/><path d="M306 96h122v36H306z" fill="#2f0a1e"/><text x="367" y="120" font-family="Figtree,sans-serif" font-weight="700" font-size="17" fill="#fff" text-anchor="middle">Review this</text></svg></div><div><small>Personal project, 2026</small><h3>AI Referee Assistant</h3>
+<p>A prototype that watches recorded football matches and flags possible fouls and penalties. A person replays the moment and decides.</p>
+<div class="r"><b class="n">0.719</b><span>F1 on the calibration set: 20 matches, 353 labelled incidents</span></div>
+<p>I also tried to find fouls the referee missed. After more than ten experiments it still wasn't reliable, so the tool doesn't claim to do it.</p><p class="tools">Python, SPIVAK, SoccerNet, VideoMAE, YOLO</p></div></article>
+<article class="p" style="--i:3;--c:#ffc2d2;--a:#e3c38f"><div class="art"><svg preserveAspectRatio="xMidYMid slice" id="sat" viewBox="0 0 560 400" role="img" aria-label="Illustration of a campus seen from above, with greener and drier areas"></svg></div><div><small>Personal project, 2026</small><h3>AI Green Planner</h3>
+<p>It reads satellite images of two Helwan campus areas and maps where greenery is thin, so planners know where to look first. People choose the planting sites.</p>
+<div class="bars" role="img" aria-label="Processing time fell from 159 to 34 seconds"><div>159 s before</div><div>34 s after</div></div><p>Same outputs, measured in a benchmark run.</p><p class="tools">Python, FastAPI, PostGIS, MapLibre, Sentinel-2</p></div></article>
+<article class="p" style="--i:4;--c:#ffe14d;--a:#5f173c"><div class="art"><svg id="rd" preserveAspectRatio="xMidYMid slice" viewBox="0 0 560 400" role="img" aria-label="A car on a winding road, with a warning pin at a hole ahead"><path fill="#5f173c" d="M0 0h560v400H0z"/><circle cx="438" cy="78" r="38" fill="#ffd6e2"/><path d="M0 176Q120 96 260 160T560 130V400H0z" fill="#7d2850"/><path d="M0 250Q160 190 330 236T560 220V400H0z" fill="#4a0f2e"/><path d="M-20 372C160 372 150 262 290 262S420 196 600 190" fill="none" stroke="#2f0a1e" stroke-width="70"/><path d="M-20 372C160 372 150 262 290 262S420 196 600 190" fill="none" stroke="#ffe14d" stroke-width="5" stroke-dasharray="24 20"/><ellipse cx="396" cy="232" rx="30" ry="10" fill="#0d0207"/><g class="pin"><path d="M396 222C360 176 346 158 346 130a50 50 0 0 1 100 0c0 28-14 46-50 92z" fill="#d3122f" stroke="#fff" stroke-width="6" stroke-linejoin="round"/><path d="M396 102v32" stroke="#fff" stroke-width="13" stroke-linecap="round"/><circle cx="396" cy="156" r="8" fill="#fff"/></g><g class="car"><path d="M-46 8V-12l14-4 14-22h36l18 22 14 6V8z" fill="#ff8fa9" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><path d="M-24-16l9-15H0v15zM6-31h10l12 15H6z" fill="#2f0a1e"/><circle cx="-24" cy="8" r="10" fill="#0d0207" stroke="#fff" stroke-width="4"/><circle cx="28" cy="8" r="10" fill="#0d0207" stroke="#fff" stroke-width="4"/></g></svg></div><div><small>Personal project, 2026</small><h3>Roadly</h3><p>A road safety app for drivers in Egypt, in Arabic and English. It gives directions, takes reports of road problems with photos and a location, and has an SOS screen for when your car breaks down.</p><p>A traffic room checks each report before drivers see it. A YOLO camera tool also spots traffic that may have stopped, and a person always makes the final call.</p><p class="tools">Python, SQLite, JavaScript, Capacitor, YOLO, OpenCV</p><p>It's a pilot. The camera part is still experimental, and nothing is linked to official systems yet.</p></div></article>
+<article class="p" style="--i:5;--c:#d3122f;--a:#ffb3c7;color:#fff"><div class="art"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 560 400" role="img" aria-label="A phone with an SOS button in front of a car"><path fill="#ffb3c7" d="M0 0h560v400H0z"/><path fill="#c74a6e" d="M0 300h560v100H0z"/><path fill="#ffd6e2" d="M0 344h90v12H0zM430 344h130v12H430z"/><path d="M196 306v-62l52-16 54-74h142l58 74 74 20v58z" fill="#4a0f2e"/><path d="M196 306v-26h380v26z" fill="#2f0a1e"/><path d="M276 226l40-54h52v54zM384 172h50l42 54h-92z" fill="#ffd6e2"/><circle cx="290" cy="306" r="38" fill="#2f0a1e"/><circle cx="490" cy="306" r="38" fill="#2f0a1e"/><circle cx="290" cy="306" r="15" fill="#fff"/><circle cx="490" cy="306" r="15" fill="#fff"/><g class="ph"><g transform="rotate(-7 130 210)"><rect x="60" y="68" width="156" height="292" rx="26" fill="#6b1f41"/><rect x="48" y="58" width="156" height="292" rx="26" fill="#2f0a1e"/><rect x="58" y="68" width="136" height="272" rx="17" fill="#fff"/><rect x="104" y="76" width="44" height="9" rx="4.5" fill="#2f0a1e"/><path d="M72 102h70v10H72zM72 122h104v6H72z" fill="#4a0f2e"/><circle cx="126" cy="194" r="48" fill="#ffd6e2"/><circle cx="126" cy="194" r="36" fill="#d3122f"/><text x="126" y="202" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="700" font-size="23" fill="#fff">SOS</text><rect x="72" y="262" width="50" height="60" rx="10" fill="#ff8fa9"/><rect x="130" y="262" width="50" height="60" rx="10" fill="#ffd6e2"/></g></g></svg></div><div><small>Graduation project with a team, 2025 to 2026</small><h3>AMN, a smart car assistant</h3><p>I designed the mobile app's flows and screens in Figma. I also contributed to the Flutter app, the voice assistant and the webcam prototypes that notice a drowsy driver, a pedestrian or a phone in the driver's hand.</p><p class="tools">Figma, Flutter, Python, MediaPipe, YOLO</p><p><a href="https://github.com/NayeraYasser1/Graduation-1810"><b>Vision and voice code on GitHub</b></a></p></div></article>
+</div></section>
+
+<section class="band" id="toys"><div class="in"><h2>Small ones you can poke</h2><p class="sub">Samples made for this page. They show what each project does, and the real code is on GitHub.</p>
+<div class="g">
+<article class="t w" style="--c:#ffd6e2;--w:-.7deg"><h3>MovieDate</h3><p>Two people, two favourite films, one list that suits both. It compares genres with cosine similarity.</p>
+<div class="box"><div class="two"><select id="m1" aria-label="First film"></select><b>meets</b><select id="m2" aria-label="Second film"></select></div><div class="mv" id="mv" aria-live="polite"></div></div><a href="https://github.com/NayeraYasser1/Movie_Recommendation_Project">MovieDate on GitHub</a></article>
+<article class="t dk" style="--c:#d3122f;--w:1.2deg"><h3>Finger counter</h3><p>Counts the fingers you hold up to the webcam. Tap one to fold it.</p>
+<div class="box"><svg id="hand" viewBox="0 0 220 190"></svg></div><a href="https://github.com/NayeraYasser1/Finger-Counter-Using-Hand-Tracking">Finger counter on GitHub</a></article>
+<article class="t" style="--c:#ffe14d;--w:1deg"><h3>Face emotion reader</h3><p>DeepFace guesses the mood in a photo or on a webcam. These are its real scores on four test photos.</p>
+<div class="box"><svg id="face" viewBox="0 0 220 140" role="img" aria-label="A drawn face"></svg><div class="ch" id="fb"></div><p class="out" id="fo" aria-live="polite"></p></div><a href="https://github.com/NayeraYasser1/Realtime-Face-Emotion-Recognition">Emotion reader on GitHub</a></article>
+<article class="t dk w" style="--c:#4a0f2e;--w:.6deg"><h3>Ask Your PDF</h3><p>Finds the two passages closest in meaning to your question, even when the words don't match. No API key needed.</p>
+<div class="box"><div class="ch" id="pb"></div><div id="pp" style="display:grid;gap:7px"></div></div><a href="https://github.com/NayeraYasser1/ask-you-pdf">Ask Your PDF on GitHub</a></article>
+<article class="t" style="--c:#ff8fa9;--w:-1.1deg"><h3>Object detection</h3><p>First trials with SSD MobileNet and YOLOv5, on photos and a live webcam.</p>
+<div class="box"><svg id="scene" viewBox="0 0 220 140" role="img" aria-label="A person standing next to a car"></svg><div class="ch"><button type="button" id="ob" aria-pressed="false">What's in here?</button></div></div><a href="https://github.com/NayeraYasser1/Object-Detection">Object detection on GitHub</a></article>
+<article class="t" style="--c:#ffd6e2;--w:.8deg"><h3>Tweet mood</h3><p>Scores 500 tweets with VADER and with a RoBERTa model. These two are real VADER scores.</p>
+<div class="box"><div class="ch" id="tb"></div><div class="met"><i id="ti"></i></div><p class="big" id="to" aria-live="polite"></p></div><a href="https://github.com/NayeraYasser1/twittwer-sentimental-extractions">Tweet mood on GitHub</a></article>
+<article class="t e dk" style="--c:#c74a6e;--w:-.8deg"><h3>Exam score guess</h3><p>A first regression model. It predicts an exam score from study hours alone, on 6,607 student records.</p>
+<div class="box"><p class="big">±2.4 points</p><p>average miss. Hours explain only 23% of the differences between students, so studying isn't the whole story.</p></div><a href="https://github.com/NayeraYasser1/Student-score-PRE">Exam score guess on GitHub</a></article>
+</div></div></section>
+
+<section class="band" id="skills"><div class="in"><h2>What I work with</h2><dl>
+<div><dt>LLMs and documents</dt><dd>RAG, LangChain, OpenAI API, Claude API, Ollama, Whisper, Hugging Face, FAISS, Sentence Transformers</dd></div>
+<div><dt>Machine learning</dt><dd>scikit-learn, TensorFlow, Keras, XGBoost, model evaluation, recommendation systems</dd></div>
+<div><dt>Computer vision</dt><dd>OpenCV, YOLO, MediaPipe, DeepFace</dd></div>
+<div><dt>Code and data</dt><dd>Python, SQL, C++, JavaScript, Dart, Pandas, NumPy, Power BI</dd></div>
+<div><dt>Building and shipping</dt><dd>FastAPI, PostGIS, Streamlit, Docker, Git, Flutter, Figma</dd></div>
+<div><dt>Languages</dt><dd>Arabic (native), English (fluent), French (intermediate), Italian (basic)</dd></div></dl></div></section>
+<section class="band" id="about"><div class="in"><div class="gr"><h2>So far</h2><img class="girl gd" src="nayera-grad.webp" width="904" height="1172" alt="Cartoon of Nayera in a graduation cap and gown, holding a diploma"></div><ul>
+<li><span>Nov 2026 to now</span><div><b>AI Engineer</b>, Orris Event Solutions, Cairo</div></li>
+<li><span>May 2025</span><div><b>AI Engineer Trainee</b>, Instant Software Solutions</div></li>
+<li><span>Sep 2024</span><div><b>Cloud Computing Intern</b>, Orange Egypt</div></li>
+<li><span>2021 to 2026</span><div><b>B.Sc. in Communication and Information Technology</b>, Capital University (formerly Helwan), GPA 3.11 out of 4.00</div></li>
+<li><span>2024 to 2025</span><div><b>AI Diploma</b>, 170 hours, Instant Software Solutions</div></li></ul></div></section>
+<section class="band" id="contact"><div class="in ct"><div><h2>Say hi</h2><a class="mail" href="mailto:ynayera13@gmail.com">ynayera13@gmail.com</a>
+<div class="row"><a class="b f" href="https://www.linkedin.com/in/nayera-el-mahdy/">LinkedIn</a><a class="b" href="https://github.com/NayeraYasser1">GitHub</a></div></div><div class="girl hi" role="img" aria-label="Cartoon of Nayera waving hello"><img src="wave-back.webp" alt=""><img class="wv" src="wave-hand.webp" alt=""><img src="wave-body.webp" alt=""></div></div></section>
+<script>{
+const $=s=>document.querySelector(s),N=64,w=$('#wave'),T=42*60;
+const Q=[["Who is booking the venue?",1120,"Sara is. She'll confirm the hall by Thursday.","Sara: I'll call the venue and confirm the hall by Thursday."],
+["What did we decide about the stage?",545,"One round stage in the middle, with no side screens.","Omar: Let's go with one round stage and drop the side screens."],
+["متى موعد البروفة؟",2010,"البروفة يوم الأحد الساعة ٤ مساءً.","منى: خلينا نعمل البروفة يوم الأحد الساعة أربعة."]];
+let h='';for(let i=0;i<N;i++)h+=`<i style="--n:${i%9};height:${Math.round(18+38*Math.abs(Math.sin(i*1.7))+40*Math.abs(Math.sin(i*.43+1)))}%"></i>`;
+w.insertAdjacentHTML('afterbegin',h);
+const f=t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0');
+const go=k=>{const[q,t,a,s]=Q[k],p=t/T,c=Math.round(p*N),rtl=k===2?' dir="rtl" lang="ar"':'';
+$('#head').style.left=p*100+'%';$('#head span').textContent=f(t);
+w.querySelectorAll('i').forEach((e,i)=>e.classList.toggle('on',Math.abs(i-c)<3));
+document.querySelectorAll('.qs button').forEach((b,i)=>b.setAttribute('aria-pressed',i===k));
+$('#ans').innerHTML=`<div${rtl}>${a} <strong dir="ltr">${f(t)}</strong><q>${s}</q></div>`};
+$('.qs').innerHTML=Q.map((q,i)=>`<button type="button" id="q${i}"${i===2?' lang="ar" dir="rtl"':''}>${q[0]}</button>`).join('');
+document.querySelectorAll('.qs button').forEach((b,i)=>b.addEventListener('click',()=>go(i)));go(0);
+const G=['#e3c38f','#cfc07c','#9fb765','#6ea450','#3f8a41'];let s='<rect width="560" height="400" fill="#e3c38f"/>';
+for(let y=0;y<10;y++)for(let x=0;x<14;x++){const v=Math.sin(x*.55+1)+Math.cos(y*.7-x*.2);s+=`<rect x="${x*40}" y="${y*40}" width="40.5" height="40.5" fill="${G[Math.max(0,Math.min(4,Math.round((v+1.7)*1.25)))]}"/>`}
+s+='<path d="M-10 262 220 214 570 300M236-10l-16 224 40 200" fill="none" stroke="#f6ead3" stroke-width="16"/>';
+[[70,70,96,56],[300,60,120,48],[448,110,60,96],[86,300,110,54],[330,330,120,44]].forEach(([x,y,a,b])=>s+=`<rect x="${x+9}" y="${y+9}" width="${a}" height="${b}" fill="#0003"/><rect x="${x}" y="${y}" width="${a}" height="${b}" fill="#fff6ec"/><rect x="${x}" y="${y+b/2}" width="${a}" height="${b/2}" fill="#e6d3c4"/>`);
+s+='<path d="M270 128h142v96H270z" fill="none" stroke="#d3122f" stroke-width="6" stroke-dasharray="14 9"/><path d="M270 224h112v34H270z" fill="#d3122f"/><text x="326" y="247" font-family="Figtree,sans-serif" font-weight="700" font-size="16" fill="#fff" text-anchor="middle">Look here</text>';
+$('#sat').innerHTML=s;
+
+}</script>
+<script>{
+const $=s=>document.querySelector(s),A=s=>[...document.querySelectorAll(s)];
+let b='';for(let i=0;i<28;i++){const r=i%2?46:57,a=i*Math.PI/14;b+=(i?'L':'M')+(60+r*Math.cos(a)).toFixed(1)+' '+(60+r*Math.sin(a)).toFixed(1)}$('#burst').setAttribute('d',b+'Z');
+addEventListener('pointermove',v=>{const x=v.clientX/innerWidth-.5;$('#peek').style.rotate=(x*7).toFixed(1)+'deg'});
+$('#peek').addEventListener('click',()=>{$('#peek').classList.add('d');setTimeout(()=>$('#peek').classList.remove('d'),650)});
+A('h1 span').forEach(e=>e.addEventListener('click',()=>{e.classList.add('j');setTimeout(()=>e.classList.remove('j'),260)}));
+A('.st').forEach(e=>{let x=0,y=0,s=null;
+e.addEventListener('pointerdown',v=>{s=[v.clientX-x,v.clientY-y];e.setPointerCapture(v.pointerId);e.style.zIndex=9});
+e.addEventListener('pointermove',v=>{if(!s)return;x=v.clientX-s[0];y=v.clientY-s[1];e.style.translate=x+'px '+y+'px'});
+for(const k of ['pointerup','pointercancel'])e.addEventListener(k,()=>{s=null})});
+const tk=['RAG','LLM apps','Computer vision','LangChain','FAISS','FastAPI','YOLO','Whisper','OpenCV','Streamlit'].map(t=>`<span>${t}</span>`).join('');$('#tk').innerHTML=tk+tk;
+const pick=(box,L,f)=>{$(box).innerHTML=L.map((t,i)=>`<button type="button" id="${box.slice(1)}${i}">${t}</button>`).join('');const go=k=>{A(box+' button').forEach((e,i)=>e.setAttribute('aria-pressed',i===k));f(k)};A(box+' button').forEach((e,i)=>e.addEventListener('click',()=>go(i)));go(0)};
+// films
+const F={'Toy Story':'Ad An Ch Co Fa','Shrek':'Ad An Ch Co Fa Ro','Finding Nemo':'Ad An Ch Co','Titanic':'Dr Ro','The Notebook':'Dr Ro','The Matrix':'Ac Sc Th','Star Wars':'Ac Ad Sc','Men in Black':'Ac Co Sc','Groundhog Day':'Co Fa Ro','Eternal Sunshine':'Dr Ro Sc','Get Out':'Ho','The Lion King':'Ad An Ch Dr Mu'},T=Object.keys(F);
+const sim=(a,b)=>{const p=F[a].split(' '),q=F[b].split(' ');return p.filter(x=>q.includes(x)).length/Math.sqrt(p.length*q.length)};
+A('#m1,#m2').forEach((s,i)=>{s.innerHTML=T.map(t=>`<option>${t}</option>`).join('');s.value=i?'Titanic':'The Matrix';s.addEventListener('change',mv)});
+function mv(){const a=$('#m1').value,b=$('#m2').value;$('#mv').innerHTML=T.filter(t=>t!==a&&t!==b).map(t=>[t,(sim(a,t)+sim(b,t))/2]).sort((x,y)=>y[1]-x[1]).slice(0,3).map(([t,v])=>`<div><span>${t}</span><small>${Math.round(v*100)}% match</small></div>`).join('')}mv();
+// hand
+const H=[['Thumb',60,152,21,106,27,64,160,106,148],['Index finger',70,116,55,47,26,74,122,78,146],['Middle finger',97,108,93,28,27,99,118,100,144],['Ring finger',124,110,132,37,26,124,120,123,146],['Little finger',147,120,167,69,23,146,128,142,150]],up=[1,1,1,1,1],PM='M57 118C76 102 138 100 158 120C164 142 160 164 146 178C141 184 140 192 140 206H86C86 192 80 184 70 174C58 162 50 152 50 142Z';
+const ln=(c,w,x)=>`<path d="M${c[0]} ${c[1]}L${c[2]} ${c[3]}" stroke="${x}" stroke-width="${w}" stroke-linecap="round"/>`,DK='#2f0a1e',PK='#ffb3c7';
+$('#hand').innerHTML='<text id="fc" x="196" y="44" text-anchor="middle" font-size="44" fill="#d3122f" font-family="Dela Gothic One,Impact,sans-serif">5</text><g id="hd"></g>'+H.map((f,i)=>`<g class="hit" role="button" tabindex="0" aria-label="${f[0]}">${ln(f.slice(1),30,'transparent')}${ln(f.slice(6),30,'transparent')}</g>`).join('');
+const dh=()=>{const o=H.filter((f,i)=>up[i]),c=H.filter((f,i)=>!up[i]);
+$('#hd').innerHTML=o.map(f=>ln(f.slice(1),f[5]+8,DK)).join('')+`<path d="${PM}" fill="${PK}" stroke="${DK}" stroke-width="8" stroke-linejoin="round"/>`+o.map(f=>ln(f.slice(1),f[5],PK)).join('')+`<path d="${PM}" fill="${PK}"/><path d="M72 146Q88 160 86 180M96 152Q122 140 146 148" fill="none" stroke="#e0708f" stroke-width="3.500" stroke-linecap="round"/>`+o.map(f=>{const k=(a,b,t)=>a+(b-a)*t,x=k(f[1],f[3],.52),y=k(f[2],f[4],.52),n=Math.hypot(f[3]-f[1],f[4]-f[2]),u=(f[4]-f[2])/n*6,v=-(f[3]-f[1])/n*6;return `<path d="M${x-u} ${y-v}L${x+u} ${y+v}" stroke="#e0708f" stroke-width="3" stroke-linecap="round"/>`}).join('')+c.reverse().map(f=>ln(f.slice(6),f[5]+7,DK)+ln(f.slice(6),f[5]-1,'#ff9db8')).join('');
+A('#hand .hit').forEach((g,i)=>g.setAttribute('aria-pressed',!!up[i]));$('#fc').textContent=up.reduce((a,c)=>a+c)};dh();
+A('#hand .hit').forEach((g,i)=>{const f=()=>{up[i]^=1;dh()};g.addEventListener('click',f);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}})});
+// face
+const M=[['M82 88q28 34 56 0z',0,'It says happy, 100% sure.'],['M86 104q24-22 48 0',8,'It says sad, 61% sure.'],['M92 98q18-14 36 0 -18 12-36 0z',8,'It says fear, 72% sure.'],['M90 100h40',12,'It says happy, 94% sure. Wrong! It fell for this one.']];
+pick('#fb',['Happy','Sad','Afraid','Scared'],k=>{const[m,b,t]=M[k];$('#face').innerHTML=`<circle cx="110" cy="70" r="62" fill="#ffb3c7" stroke="#2f0a1e" stroke-width="4"/><circle cx="88" cy="62" r="${k>1?9:6}" fill="#2f0a1e"/><circle cx="132" cy="62" r="${k>1?9:6}" fill="#2f0a1e"/><path d="M76 ${42+b/2}l22 ${-b}M144 ${42+b/2}l-22 ${-b}" stroke="#2f0a1e" stroke-width="5" stroke-linecap="round"/><path d="${m}" fill="${k===0||k===2?'#d3122f':'none'}" stroke="#2f0a1e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M40 28V10h20M160 10h20v18M180 112v18h-20M60 130H40v-18" fill="none" stroke="#d3122f" stroke-width="5"/>`;$('#fo').textContent=t});
+// pdf
+const P=['Staff may work from home two days a week.','The office opens at 8 am and closes at 6 pm.','A manager must approve remote days by Sunday.','Laptops are replaced every four years.','Report a broken screen to the help desk the same day.'],W=[[0,2],[3,4]];
+$('#pp').innerHTML=P.map(t=>`<div class="pas">${t}</div>`).join('');
+pick('#pb',['Can I skip the commute?','What if my computer dies?'],k=>A('.pas').forEach((e,i)=>e.classList.toggle('hit',W[k].includes(i))));
+// scene
+$('#scene').innerHTML='<path fill="#ffd6e2" d="M0 0h220v140H0z"/><path fill="#c74a6e" d="M0 104h220v36H0z"/><path d="M86 106V86l16-4 16-24h50l18 24 20 6v18z" fill="#d3122f" stroke="#2f0a1e" stroke-width="3" stroke-linejoin="round"/><path d="M112 82l12-17h18v17zM148 65h17l12 17h-29z" fill="#fff"/><circle cx="112" cy="108" r="12" fill="#2f0a1e"/><circle cx="180" cy="108" r="12" fill="#2f0a1e"/><circle cx="112" cy="108" r="5" fill="#fff"/><circle cx="180" cy="108" r="5" fill="#fff"/><circle cx="46" cy="42" r="12" fill="#4a0f2e"/><path d="M32 122V68q0-12 14-12t14 12v54H49V92h-6v30z" fill="#4a0f2e"/><g id="bx" visibility="hidden" font-family="Figtree,sans-serif" font-weight="700" font-size="13"><path d="M24 26h44v100H24zM80 52h132v72H80z" fill="none" stroke="#ffe14d" stroke-width="4"/><path d="M22 8h54v18H22zM78 34h36v18H78z" fill="#ffe14d"/><text x="27" y="22" fill="#2f0a1e">person</text><text x="84" y="48" fill="#2f0a1e">car</text></g>';
+$('#ob').addEventListener('click',e=>{const o=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',o);$('#bx').setAttribute('visibility',o?'visible':'hidden')});
+// tweets
+const V=[.61,-.66];pick('#tb',['i am so happy','this is the worst thing ever!'],k=>{$('#ti').style.left=(V[k]+1)*50+'%';$('#to').textContent=(V[k]>0?'+':'−')+Math.abs(V[k])});
+}</script>
+</body></html>
